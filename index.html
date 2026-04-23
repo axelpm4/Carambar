@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blagues Carambar</title>
+  <meta name="description" content="Application de blagues Carambar">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="./assete/img/response.png">
+</head>
+
+<body>
+  <header>
+    <div class="header-logo"></div>
+    <div class="header-btn-container">
+      <button class="btn-header">Action 1</button>
+      <button class="btn-header">Action 2</button>
+      <button class="btn-header">Action 3</button>
+    </div>
+  </header>
+
+  <main>
+    <div class="main-img"></div>
+
+    <section class="blague-carambar-container">
+      <h1>Blagues Carambar</h1>
+
+      <div id="blaguesContainer">
+        <p>Chargement des blagues...</p>
+      </div>
+
+      <button id="boutonNouvelleBlague">Afficher une autre blague !</button>
+      <button id="boutonBlagueSuivante">Blague suivante</button>
+
+      <div id="popupReponse" class="popup-reponse">
+        <div class="popup-content">
+          <p id="contenuReponse"></p>
+          <button id="fermerPopup">Fermer</button>
+        </div>
+      </div>
+
+      <button id="ajouterBlagueBDD" class="btn-modal-trigger">Ajouter une blague</button>
+
+      <div id="addJokeModal" class="modal-overlay">
+        <div class="modal-content">
+          <button class="close-modal" type="button">&times;</button>
+
+          <h2>Ajouter une Nouvelle Blague</h2>
+
+          <label for="NewBlague">Blague :</label>
+          <input type="text" id="NewBlague">
+
+          <label for="NewResponse">Réponse :</label>
+          <input type="text" id="NewResponse">
+
+          <button id="ajout-btn">Ajouter</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-container">
+      <div class="footer-btn-container">
+        <button class="btn-footer">Action 1</button>
+        <button class="btn-footer">Action 2</button>
+        <button class="btn-footer">Action 3</button>
+      </div>
+      <p>© 2025 Axel Paulino Marquez</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

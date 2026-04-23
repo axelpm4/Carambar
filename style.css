@@ -1,0 +1,309 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Roboto, sans-serif;
+  background: rgb(239, 10, 132);
+  color: #333;
+  text-align: center;
+}
+
+/* Header */
+header {
+  height: 18vh;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  background: center / cover no-repeat url("./assete/img/header-carambar.png");
+}
+
+.header-btn-container {
+  width: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.btn-header {
+  width: 30%;
+  border: 1px solid rgba(208, 28, 109, 0.824);
+  border-radius: 20pt;
+  background: #e9e6ca;
+  color: #f60b0b;
+  font-size: large;
+  cursor: pointer;
+  box-shadow: #524d4d75 3px 2px 3px;
+}
+
+/* Main */
+.main-img {
+  padding-top: 20%;
+  border: 2px solid #f60b0b;
+  background: center / cover no-repeat url("./assete/img/GRAND_JEU_CARAMBAR__2_.png");
+}
+
+h1 {
+  margin-top: 20px;
+  font-size: 3em;
+  color: #ffea07;
+  text-shadow: #524d4d75 3px 2px 3px;
+}
+
+.blague-carambar-container {
+  padding: 5%;
+}
+
+#blaguesContainer {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.blague-container {
+  width: 90%;
+  max-width: 500px;
+  margin-bottom: 15px;
+  padding: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  text-align: left;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.blague-container p {
+  margin: 0;
+}
+
+.reponse-image {
+  width: 15%;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+/* Boutons principaux */
+#boutonNouvelleBlague,
+#boutonBlagueSuivante,
+.btn-modal-trigger {
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 10px;
+  border: 1px solid red;
+  box-shadow: #524d4d75 3px 2px 3px;
+  transition: 0.3s;
+}
+
+#boutonNouvelleBlague {
+  background: #4caf50;
+  color: #ffe500;
+}
+
+#boutonNouvelleBlague:hover {
+  background: #e1ea36;
+  color: #d92f2f;
+  transform: translateY(-2px);
+}
+
+#boutonBlagueSuivante {
+  background: #ffe500;
+  color: #4caf50;
+}
+
+#boutonBlagueSuivante:hover {
+  background: #d92f2f;
+  color: #e1ea36;
+  transform: translateY(-2px);
+}
+
+.btn-modal-trigger {
+  margin-top: 20px;
+  background: #fce73a;
+  color: #f60b0b;
+  border: 2px solid #d32f2f;
+}
+
+.btn-modal-trigger:hover {
+  background: #e1ea36;
+  transform: translateY(-2px);
+}
+
+/* Popup réponse */
+#popupReponse {
+  display: none;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  max-width: 90%;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.95);
+  border: 1px solid #000;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  z-index: 10;
+}
+
+#popupReponse p {
+  margin-bottom: 15px;
+  font-size: 1.2em;
+}
+
+#popupReponse button {
+  background: #f44336;
+  color: #fff;
+  border: 0;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+#popupReponse button:hover {
+  background: #d32f2f;
+}
+
+/* Modale */
+.modal-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  position: relative;
+  width: 83%;
+  padding: 4%;
+  margin: auto;
+  text-align: center;
+  background: gold;
+  border: 4px solid #d92f2f;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.close-modal {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 28px;
+  font-weight: bold;
+  cursor: pointer;
+  background: transparent;
+  border: 0;
+  color: #aaa;
+}
+
+.close-modal:hover {
+  color: #000;
+}
+
+.modal-content h2 {
+  color: #f60b0b;
+  margin-bottom: 20px;
+  font-size: 1.8em;
+}
+
+.AjouterBlagues {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.AjouterBlagues label {
+  color: #ff0505;
+  font-family: fangsong;
+  font-size: x-large;
+}
+
+#NewBlague,
+#NewResponse {
+  width: 90%;
+  font-size: large;
+  padding: 8px;
+  border-radius: 12pt;
+  border: 1px solid #e20a0a;
+}
+
+#ajout-btn {
+  width: 30%;
+  padding: 10px;
+  margin-top: 10px;
+  background: #4caf50;
+  color: #ffe500;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  box-shadow: #524d4d75 3px 2px 3px;
+  transition: 0.3s;
+}
+
+#ajout-btn:hover {
+  background: #e1ea36;
+  color: #d92f2f;
+}
+
+/* Footer */
+.footer-container {
+  height: 15vh;
+  width: 100%;
+  background: #fce73a;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+.footer-btn-container {
+  width: 90%;
+}
+
+.btn-footer {
+  width: 25%;
+  cursor: pointer;
+  border: 0;
+  background: #fce73a;
+  color: #f60b0b;
+  font-size: 1rem;
+  text-shadow: #524d4d75 3px 2px 3px;
+}
+
+.btn-footer:hover {
+  color: #fff;
+  font-weight: 700;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .blague-container {
+    width: 95%;
+  }
+
+  #popupReponse {
+    width: 95%;
+    left: 5%;
+    transform: translate(0, -50%);
+  }
+
+  .modal-content {
+    width: 95%;
+    padding: 20px 15px;
+  }
+
+  #ajout-btn {
+    width: 50%;
+  }
+}
